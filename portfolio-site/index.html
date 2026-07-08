@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A premium, interactive portfolio website with immersive animations and a luxury dark aesthetic."
+    />
+    <title>Aria Voss | Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader__ring"></div>
+      <p>Initializing experience</p>
+    </div>
+
+    <div class="bg-grid"></div>
+    <canvas id="particle-canvas"></canvas>
+
+    <nav class="nav glass">
+      <a href="#home" class="brand">A<span>V</span></a>
+      <div class="nav__links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a href="#contact" class="nav__cta magnetic">Let’s Talk</a>
+    </nav>
+
+    <div class="progress-bar" id="progressBar"></div>
+    <button class="scroll-top" id="scrollTop" aria-label="Back to top">↑</button>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero__content reveal">
+          <p class="eyebrow">Luxury digital experiences • creative engineering</p>
+          <h1>
+            I build <span>immersive</span> products that feel like the future.
+          </h1>
+          <p class="hero__text">
+            I’m Parth Gangwar, a multidisciplinary developer and designer crafting refined digital experiences with motion, strategy, and precision.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#about" class="button magnetic">About Me</a>
+            <a href="#projects" class="button button--secondary magnetic">Projects</a>
+            <a href="#skills" class="button magnetic">Skills</a>
+            <a href="#experience" class="button button--secondary magnetic">Experience</a>
+            <a href="#services" class="button magnetic">Services</a>
+            <a href="#achievements" class="button button--secondary magnetic">Achievements</a>
+            <a href="#gallery" class="button magnetic">Gallery</a>
+            <a href="assets/cv.txt" download class="button button--secondary magnetic">Download CV</a>
+            <a href="#contact" class="button magnetic">Contact</a>
+            <a href="https://github.com" target="_blank" rel="noreferrer" class="button button--secondary magnetic">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="button magnetic">LinkedIn</a>
+            <a href="https://discord.com" target="_blank" rel="noreferrer" class="button button--secondary magnetic">Discord</a>
+            <a href="https://youtube.com" target="_blank" rel="noreferrer" class="button magnetic">YouTube</a>
+            <a href="#resume" class="button button--secondary magnetic">Resume</a>
+          </div>
+
+          <div class="hero__stats">
+            <div>
+              <strong>12+</strong>
+              <span>Years building</span>
+            </div>
+            <div>
+              <strong>85+</strong>
+              <span>Products launched</span>
+            </div>
+            <div>
+              <strong>24/7</strong>
+              <span>Creative focus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="orb orb--one"></div>
+          <div class="orb orb--two"></div>
+          <div class="glass card card--hero">
+            <div class="card__topline">Current focus</div>
+            <h3>AI interfaces, immersive products, and cinematic web experiences.</h3>
+            <p>
+              Combining product strategy, motion systems, and next-gen frontend craft into deeply engaging digital journeys.
+            </p>
+            <div class="chip-row">
+              <span class="chip">React</span>
+              <span class="chip">Three.js</span>
+              <span class="chip">AI UX</span>
+              <span class="chip">Motion</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>Designing atmospheric experiences with clarity and impact
+            - PARTH .</h2>
+        </div>
+        <div class="about-grid">
+          <div class="glass card reveal">
+            <p>
+              hey I am Parth Gangwar , a frontend engineer and product designer.  I blend product thinking, visual storytelling, and technical execution to create web experiences that feel elevated and intuitive. My work spans startups, luxury brands, and bold creative products where motion and polish matter.
+            </p>
+            <p>
+              Every detail is tuned for performance, accessibility, and emotion so the interface feels both premium and effortless.
+            </p>
+          </div>
+          <div class="glass card reveal">
+            <div class="pill-list">
+              <span class="pill">Frontend Engineering</span>
+              <span class="pill">AI Product Design</span>
+              <span class="pill">UI/UX Systems</span>
+              <span class="pill">Game-inspired Interaction</span>
+              <span class="pill">Brand Storytelling</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Technical Skills</p>
+          <h2>Crafted for precision, speed, and visual impact.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="glass card reveal">
+            <h3>Programming Languages</h3>
+            <div class="skill">
+              <div class="skill__meta"><span>TypeScript</span><strong>95%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="95"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>Python</span><strong>90%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="90"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>Java</span><strong>84%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="84"></span></div>
+            </div>
+          </div>
+          <div class="glass card reveal">
+            <h3>Frameworks</h3>
+            <div class="skill">
+              <div class="skill__meta"><span>React / Next.js</span><strong>96%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="96"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>Node.js</span><strong>88%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="88"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>Three.js</span><strong>82%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="82"></span></div>
+            </div>
+          </div>
+          <div class="glass card reveal">
+            <h3>AI Development</h3>
+            <div class="skill">
+              <div class="skill__meta"><span>Prompt Systems</span><strong>92%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="92"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>LLM Apps</span><strong>89%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="89"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>Data Pipelines</span><strong>86%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="86"></span></div>
+            </div>
+          </div>
+          <div class="glass card reveal">
+            <h3>Game / UI Design</h3>
+            <div class="skill">
+              <div class="skill__meta"><span>Unity / Unreal</span><strong>80%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="80"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>Motion Design</span><strong>94%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="94"></span></div>
+            </div>
+            <div class="skill">
+              <div class="skill__meta"><span>Visual Systems</span><strong>91%</strong></div>
+              <div class="bar"><span class="bar__fill" data-width="91"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Services</p>
+          <h2>Signature services for bold digital brands.</h2>
+        </div>
+        <div class="services-grid">
+          <div class="glass card reveal">
+            <h3>Immersive Websites</h3>
+            <p>High-performance experiences with cinematic motion and premium storytelling.</p>
+          </div>
+          <div class="glass card reveal">
+            <h3>AI Products</h3>
+            <p>Intuitive AI tools and smart interfaces designed for real-world interaction.</p>
+          </div>
+          <div class="glass card reveal">
+            <h3>Brand Systems</h3>
+            <p>Visual languages and UI systems that feel modern, consistent, and future-ready.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Featured Projects</p>
+          <h2>Selected work that blends elegance with utility.</h2>
+        </div>
+        <div class="filter-row reveal">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="ai">AI</button>
+          <button class="filter" data-filter="web">Web</button>
+          <button class="filter" data-filter="ui">UI</button>
+        </div>
+        <div class="projects-grid">
+          <article class="glass card project reveal" data-category="ai">
+            <div class="project__preview preview--one"></div>
+            <div class="project__content">
+              <div class="chip-row">
+                <span class="chip">LLM</span>
+                <span class="chip">React</span>
+              </div>
+              <h3>Neural Studio</h3>
+              <p>A premium AI workspace with cinematic interfaces and fluid multimodal workflows.</p>
+              <div class="project__actions">
+                <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="#contact">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="glass card project reveal" data-category="web">
+            <div class="project__preview preview--two"></div>
+            <div class="project__content">
+              <div class="chip-row">
+                <span class="chip">Next.js</span>
+                <span class="chip">Motion</span>
+              </div>
+              <h3>Helio Commerce</h3>
+              <p>An elevated storefront with immersive product storytelling and dynamic micro-interactions.</p>
+              <div class="project__actions">
+                <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="#contact">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <article class="glass card project reveal" data-category="ui">
+            <div class="project__preview preview--three"></div>
+            <div class="project__content">
+              <div class="chip-row">
+                <span class="chip">Design System</span>
+                <span class="chip">Figma</span>
+              </div>
+              <h3>Nova Identity</h3>
+              <p>A flexible visual system for luxury apps with luminous gradients and tactile motion.</p>
+              <div class="project__actions">
+                <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="#contact">Live Demo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="achievements" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Achievements & Statistics</p>
+          <h2>Quantified impact with measurable momentum.</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="glass card reveal">
+            <strong class="counter" data-target="85">0</strong>
+            <span>Projects completed</span>
+          </div>
+          <div class="glass card reveal">
+            <strong class="counter" data-target="12">0</strong>
+            <span>Years of experience</span>
+          </div>
+          <div class="glass card reveal">
+            <strong class="counter" data-target="24">0</strong>
+            <span>Technologies mastered</span>
+          </div>
+          <div class="glass card reveal">
+            <strong class="counter" data-target="38">0</strong>
+            <span>Clients served</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>A visual chronicle of exploration and craft.</h2>
+        </div>
+        <div class="gallery-grid">
+          <div class="glass card reveal gallery-card"></div>
+          <div class="glass card reveal gallery-card"></div>
+          <div class="glass card reveal gallery-card"></div>
+          <div class="glass card reveal gallery-card"></div>
+        </div>
+      </section>
+
+      <section id="experience" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Experience • Certifications • Timeline</p>
+          <h2>From concept to launch, every milestone is shaped with intent.</h2>
+        </div>
+        <div class="timeline-grid">
+          <div class="glass card reveal">
+            <h3>Experience</h3>
+            <ul class="timeline-list">
+              <li><strong>2022 – Present</strong><span>Lead Creative Developer at Northstar Lab</span></li>
+              <li><strong>2019 – 2022</strong><span>Senior UI Engineer at Flux Studio</span></li>
+              <li><strong>2016 – 2019</strong><span>Interactive Designer at Halo Interactive</span></li>
+            </ul>
+          </div>
+          <div class="glass card reveal">
+            <h3>Certifications</h3>
+            <ul class="timeline-list">
+              <li><strong>Google UX</strong><span>Certified Specialist</span></li>
+              <li><strong>Meta Frontend</strong><span>Professional Certificate</span></li>
+              <li><strong>Unity</strong><span>Advanced Game Design</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2>Trusted by founders and vision-led teams.</h2>
+        </div>
+        <div class="testimonials-grid">
+          <div class="glass card reveal">
+            <p>“Every interaction feels premium and intentional. The level of polish was exceptional.”</p>
+            <strong>— Maya Chen, Product Director</strong>
+          </div>
+          <div class="glass card reveal">
+            <p>“The site launched like a campaign, and the experience stayed effortless across all devices.”</p>
+            <strong>— Daniel Brooks, Founder</strong>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="section__heading reveal">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s shape something luminous together.</h2>
+        </div>
+        <div class="contact-grid">
+          <form class="glass card contact-form reveal" id="contactForm">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea rows="5" name="message" required></textarea>
+            </label>
+            <button type="submit" class="button magnetic">Send Message</button>
+            <p class="form__status" role="status"></p>
+          </form>
+
+          <div class="glass card reveal">
+            <h3>Connect</h3>
+            <p>Available for select collaborations, product launches, and custom digital storytelling.</p>
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a href="https://discord.com" target="_blank" rel="noreferrer">Discord</a>
+            </div>
+            <iframe
+              title="Location map"
+              class="map"
+              src="https://www.google.com/maps?q=New%20York&z=12&output=embed"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer glass">
+      <p>© 2026 Aria Voss. Crafted with motion, purpose, and elegance.</p>
+      <div class="footer__links">
+        <a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://youtube.com" target="_blank" rel="noreferrer">YouTube</a>
+        <a href="#home">Back to top</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
